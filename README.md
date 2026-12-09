@@ -10,7 +10,7 @@ data analytics and building practical projects that solve real-world problems.
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/manoharguvvadi2528/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-black?logo=vercel)](https://portfolio-manohar-bay.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-black?logo=vercel)](https://manoharguvvadi.runs-on.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/guvvadimanohar-ux)
 
 ---
