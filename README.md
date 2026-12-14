@@ -1,9 +1,6 @@
 <p align="center">
   <a href="https://manoharguvvadi.runs-on.dev/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.webp">
-    <img width="100%" src="./assets/hero.gif" alt="Hi, I'm Manohar. I build useful things with code and data. Manohar’s textured 3D portrait from his Manu site.">
-  </picture>
+    <img width="100%" src="./assets/hero.webp" alt="Hi, I'm Manohar. I build useful things with code and data. Manohar’s textured 3D portrait from his Manu site.">
   </a>
 </p>
 
@@ -53,4 +50,4 @@ Python · SQL · Node.js · MySQL · SQLite · Excel · Power BI · LangGraph ·
 
 Thanks for stopping by — always open to AI/Data roles and collaborations.
 
-<p align="center"><sub>CODE · DATA · AI &nbsp; / &nbsp; <a href="https://manoharguvvadi.runs-on.dev/">MANOHAR</a> &nbsp; · &nbsp; Visual inspiration: <a href="https://github.com/dayinji">Sen Zheng</a></sub></p>
+<p align="center"><sub>CODE · DATA · AI &nbsp; / &nbsp; <a href="https://manoharguvvadi.runs-on.dev/">MANOHAR</a></sub></p>
